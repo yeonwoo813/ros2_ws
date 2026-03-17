@@ -1,0 +1,61 @@
+[0.009s] Invoking command in '/home/pyy/ros2_ws/build/my_cpp_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/pyy/ros2_ws/src/my_cpp_pkg -DCMAKE_INSTALL_PREFIX=/home/pyy/ros2_ws/install/my_cpp_pkg
+[0.647s] -- The C compiler identification is GNU 11.4.0
+[1.318s] -- The CXX compiler identification is GNU 11.4.0
+[1.361s] -- Detecting C compiler ABI info
+[1.518s] -- Detecting C compiler ABI info - done
+[1.525s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.535s] -- Detecting C compile features
+[1.554s] -- Detecting C compile features - done
+[1.565s] -- Detecting CXX compiler ABI info
+[1.660s] -- Detecting CXX compiler ABI info - done
+[1.669s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.669s] -- Detecting CXX compile features
+[1.669s] -- Detecting CXX compile features - done
+[1.699s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.970s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.186s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[2.359s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.365s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.375s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.420s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.461s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.557s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.561s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.775s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[2.799s] -- Found FastRTPS: /opt/ros/humble/include  
+[2.837s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.896s] -- Looking for pthread.h
+[2.998s] -- Looking for pthread.h - found
+[2.999s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[3.086s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[3.087s] -- Found Threads: TRUE  
+[3.280s] -- Found turtlesim: 1.4.3 (/opt/ros/humble/share/turtlesim/cmake)
+[3.480s] -- Configuring done
+[3.489s] -- Generating done
+[3.492s] -- Build files have been written to: /home/pyy/ros2_ws/build/my_cpp_pkg
+[3.501s] Invoked command in '/home/pyy/ros2_ws/build/my_cpp_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/pyy/ros2_ws/src/my_cpp_pkg -DCMAKE_INSTALL_PREFIX=/home/pyy/ros2_ws/install/my_cpp_pkg
+[3.504s] Invoking command in '/home/pyy/ros2_ws/build/my_cpp_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/pyy/ros2_ws/build/my_cpp_pkg -- -j8 -l8
+[3.550s] [ 50%] [32mBuilding CXX object CMakeFiles/my_sub_node.dir/src/pose_subscriber.cpp.o[0m
+[11.411s] [100%] [32m[1mLinking CXX executable my_sub_node[0m
+[12.203s] [100%] Built target my_sub_node
+[12.213s] Invoked command in '/home/pyy/ros2_ws/build/my_cpp_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/pyy/ros2_ws/build/my_cpp_pkg -- -j8 -l8
+[12.222s] Invoking command in '/home/pyy/ros2_ws/build/my_cpp_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/pyy/ros2_ws/build/my_cpp_pkg
+[12.228s] -- Install configuration: ""
+[12.228s] -- Installing: /home/pyy/ros2_ws/install/my_cpp_pkg/lib/my_cpp_pkg/my_sub_node
+[12.231s] -- Set runtime path of "/home/pyy/ros2_ws/install/my_cpp_pkg/lib/my_cpp_pkg/my_sub_node" to ""
+[12.231s] -- Installing: /home/pyy/ros2_ws/install/my_cpp_pkg/share/ament_index/resource_index/package_run_dependencies/my_cpp_pkg
+[12.232s] -- Installing: /home/pyy/ros2_ws/install/my_cpp_pkg/share/ament_index/resource_index/parent_prefix_path/my_cpp_pkg
+[12.232s] -- Installing: /home/pyy/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/environment/ament_prefix_path.sh
+[12.232s] -- Installing: /home/pyy/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/environment/ament_prefix_path.dsv
+[12.232s] -- Installing: /home/pyy/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/environment/path.sh
+[12.232s] -- Installing: /home/pyy/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/environment/path.dsv
+[12.232s] -- Installing: /home/pyy/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.bash
+[12.232s] -- Installing: /home/pyy/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.sh
+[12.233s] -- Installing: /home/pyy/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.zsh
+[12.233s] -- Installing: /home/pyy/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.dsv
+[12.233s] -- Installing: /home/pyy/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/package.dsv
+[12.233s] -- Installing: /home/pyy/ros2_ws/install/my_cpp_pkg/share/ament_index/resource_index/packages/my_cpp_pkg
+[12.233s] -- Installing: /home/pyy/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/cmake/my_cpp_pkgConfig.cmake
+[12.233s] -- Installing: /home/pyy/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/cmake/my_cpp_pkgConfig-version.cmake
+[12.233s] -- Installing: /home/pyy/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/package.xml
+[12.236s] Invoked command in '/home/pyy/ros2_ws/build/my_cpp_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/pyy/ros2_ws/build/my_cpp_pkg

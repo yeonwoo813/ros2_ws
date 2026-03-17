@@ -1,0 +1,21 @@
+[0.577s] Invoking command in '/home/pyy/ros2_ws/build/my_python_pkg': PYTHONPATH=/home/pyy/ros2_ws/build/my_python_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pyy/ros2_ws/install/my_python_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pyy/ros2_ws/build/my_python_pkg/build --no-deps symlink_data --force
+[0.833s] running develop
+[0.979s] running egg_info
+[0.979s] writing my_python_pkg.egg-info/PKG-INFO
+[0.979s] writing dependency_links to my_python_pkg.egg-info/dependency_links.txt
+[0.979s] writing entry points to my_python_pkg.egg-info/entry_points.txt
+[0.980s] writing requirements to my_python_pkg.egg-info/requires.txt
+[0.980s] writing top-level names to my_python_pkg.egg-info/top_level.txt
+[0.981s] reading manifest file 'my_python_pkg.egg-info/SOURCES.txt'
+[0.982s] writing manifest file 'my_python_pkg.egg-info/SOURCES.txt'
+[0.983s] running build_ext
+[0.984s] Creating /home/pyy/ros2_ws/install/my_python_pkg/lib/python3.10/site-packages/my-python-pkg.egg-link (link to .)
+[0.985s] Installing my_publisher script to /home/pyy/ros2_ws/install/my_python_pkg/lib/my_python_pkg
+[0.985s] Installing my_python_node script to /home/pyy/ros2_ws/install/my_python_pkg/lib/my_python_pkg
+[0.985s] Installing my_subscriber script to /home/pyy/ros2_ws/install/my_python_pkg/lib/my_python_pkg
+[0.985s] 
+[0.985s] Installed /home/pyy/ros2_ws/build/my_python_pkg
+[0.985s] running symlink_data
+[0.985s] symbolically linking /home/pyy/ros2_ws/build/my_python_pkg/resource/my_python_pkg -> /home/pyy/ros2_ws/install/my_python_pkg/share/ament_index/resource_index/packages
+[0.985s] symbolically linking /home/pyy/ros2_ws/build/my_python_pkg/package.xml -> /home/pyy/ros2_ws/install/my_python_pkg/share/my_python_pkg
+[1.022s] Invoked command in '/home/pyy/ros2_ws/build/my_python_pkg' returned '0': PYTHONPATH=/home/pyy/ros2_ws/build/my_python_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pyy/ros2_ws/install/my_python_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pyy/ros2_ws/build/my_python_pkg/build --no-deps symlink_data --force

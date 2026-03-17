@@ -1,0 +1,24 @@
+[0.989s] Invoking command in '/home/pyy/ros2_ws/src/my_python_pkg': PYTHONPATH=/home/pyy/ros2_ws/build/my_python_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pyy/ros2_ws/install/my_python_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_python_pkg build --build-base /home/pyy/ros2_ws/build/my_python_pkg/build install --record /home/pyy/ros2_ws/build/my_python_pkg/install.log --single-version-externally-managed install_data
+[1.213s] running egg_info
+[1.214s] writing ../../build/my_python_pkg/my_python_pkg.egg-info/PKG-INFO
+[1.214s] writing dependency_links to ../../build/my_python_pkg/my_python_pkg.egg-info/dependency_links.txt
+[1.214s] writing entry points to ../../build/my_python_pkg/my_python_pkg.egg-info/entry_points.txt
+[1.215s] writing requirements to ../../build/my_python_pkg/my_python_pkg.egg-info/requires.txt
+[1.215s] writing top-level names to ../../build/my_python_pkg/my_python_pkg.egg-info/top_level.txt
+[1.216s] reading manifest file '../../build/my_python_pkg/my_python_pkg.egg-info/SOURCES.txt'
+[1.217s] writing manifest file '../../build/my_python_pkg/my_python_pkg.egg-info/SOURCES.txt'
+[1.217s] running build
+[1.217s] running build_py
+[1.217s] copying my_python_pkg/my_subscriber.py -> /home/pyy/ros2_ws/build/my_python_pkg/build/lib/my_python_pkg
+[1.217s] running install
+[1.218s] running install_lib
+[1.218s] copying /home/pyy/ros2_ws/build/my_python_pkg/build/lib/my_python_pkg/my_subscriber.py -> /home/pyy/ros2_ws/install/my_python_pkg/lib/python3.10/site-packages/my_python_pkg
+[1.219s] byte-compiling /home/pyy/ros2_ws/install/my_python_pkg/lib/python3.10/site-packages/my_python_pkg/my_subscriber.py to my_subscriber.cpython-310.pyc
+[1.219s] running install_data
+[1.219s] running install_egg_info
+[1.221s] removing '/home/pyy/ros2_ws/install/my_python_pkg/lib/python3.10/site-packages/my_python_pkg-0.0.0-py3.10.egg-info' (and everything under it)
+[1.221s] Copying ../../build/my_python_pkg/my_python_pkg.egg-info to /home/pyy/ros2_ws/install/my_python_pkg/lib/python3.10/site-packages/my_python_pkg-0.0.0-py3.10.egg-info
+[1.222s] running install_scripts
+[1.240s] Installing my_python_node script to /home/pyy/ros2_ws/install/my_python_pkg/lib/my_python_pkg
+[1.241s] writing list of installed files to '/home/pyy/ros2_ws/build/my_python_pkg/install.log'
+[1.263s] Invoked command in '/home/pyy/ros2_ws/src/my_python_pkg' returned '0': PYTHONPATH=/home/pyy/ros2_ws/build/my_python_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pyy/ros2_ws/install/my_python_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_python_pkg build --build-base /home/pyy/ros2_ws/build/my_python_pkg/build install --record /home/pyy/ros2_ws/build/my_python_pkg/install.log --single-version-externally-managed install_data
